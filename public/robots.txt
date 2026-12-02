@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Jangan indeks halaman panel admin demi keamanan & kerahasiaan
+Disallow: /*?admin
+Disallow: /admin
+
+# Lokasi Peta Situs Resmi
+Sitemap: https://ra-chicken.com/sitemap.xml
